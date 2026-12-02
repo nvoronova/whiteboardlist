@@ -15,7 +15,7 @@ Recorded on 2026-12-02. "Two weeks from now" below therefore means about Decembe
 
 ## Hard filters for programs
 
-1. **Deadline.** The effective deadline must be December 5, 2026 or later. A priority, "prioritized", "full consideration" or fellowship date counts as the deadline. If submitting the application after Dec 15 would make my application late or lower priority, flag it as "low priority". Watch for phrasings like "applications received by X will be prioritized" or "after X, rolling admission until Y".
+1. **Deadline.** The effective deadline must be December 5, 2026 or later. A priority, "prioritized", "full consideration" or fellowship date counts as the deadline. If submitting the application after Dec 15 would make my application late or lower priority, flag it as "low priority". Clarified 2026-12-02: a deadline or priority date of Dec 15 itself is fine. Only Dec 14 or earlier (down to Dec 5) is "low priority". Watch for phrasings like "applications received by X will be prioritized" or "after X, rolling admission until Y".
 2. **Recommendation letters.** Letters must be able to arrive about two weeks from now (not earlier than Dec 15) or later: either the deadline is at least two weeks away, or letters may come after the application deadline.
 3. **GRE.** Exclude programs that require it. "Recommended" or "optional" is fine.
 4. **English.** My IELTS is 7.5 overall, speaking 6.5. Exclude programs that require more than 6.5 in speaking, unless they state an exception (e.g., strong applicants with a slightly lower band considered, or previous education in English, and so on).
