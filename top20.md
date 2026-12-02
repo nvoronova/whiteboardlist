@@ -33,7 +33,7 @@ Ranked from the rows in [PIs.md](PIs.md) (confirmed and low-priority tables) on 
 
 ## Coverage
 
-The 20 entries sit in 13 programs. Minnesota holds three of them, and Rutgers, VCU and Pittsburgh hold two each, so those four applications cover nine entries.
+The 20 entries sit in 15 programs. Minnesota holds three of them, and Rutgers, VCU and Pittsburgh hold two each, so those four applications cover nine entries.
 
 ## Changes on 2026-12-02 (after the Canadian programs were analyzed)
 
